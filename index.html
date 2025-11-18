@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conexão MP3 - Logística Reversa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Conexão MP3 ♻️</h1>
+        <p>Seu lixo eletrônico gerando futuro.</p>
+    </header>
+
+    <main>
+        <section class="menu-principal">
+            <button onclick="mostrarEcopontos()">📍 Encontrar Ecoponto</button>
+            <button onclick="mostrarFormulario()">🚚 Agendar Coleta</button>
+        </section>
+
+        <section id="lista-ecopontos" class="hidden">
+            <h3>Ecopontos Próximos:</h3>
+            <div class="card">
+                <h4>Mercearia do Sr. Carlos</h4>
+                <p>Rua das Mangueiras, 120 - Zona Sul</p>
+                <span class="status">Aberto agora</span>
+            </div>
+            <div class="card">
+                <h4>Associação de Moradores</h4>
+                <p>Av. Principal, S/N</p>
+                <span class="status">Recebimento até as 17h</span>
+            </div>
+        </section>
+
+        <section id="form-coleta" class="hidden">
+            <h3>Agendar Retirada (MP3)</h3>
+            <form id="formAgendamento">
+                <label for="nome">Seu Nome:</label>
+                <input type="text" id="nome" placeholder="Ex: Dona Josefina" required>
+
+                <label for="lixo">O que você tem?</label>
+                <select id="lixo">
+                    <option value="celular">Celular / Tablet</option>
+                    <option value="computador">Computador / Notebook</option>
+                    <option value="cabos">Fios e Carregadores</option>
+                    <option value="eletro">Eletrodoméstico Pequeno</option>
+                </select>
+
+                <button type="submit">Confirmar Coleta</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Apoio: Movimento MP3 | <strong>ODS 12</strong></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

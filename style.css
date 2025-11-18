@@ -1,0 +1,54 @@
+/* Definições Gerais - Foco em Mobile */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f9f4; /* Fundo claro ecológico */
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: #2e7d32; /* Verde Sustentável */
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Botões grandes para facilitar o toque no celular */
+button {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #388e3c;
+}
+
+/* Cartões dos Ecopontos */
+.card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 5px solid #2e7d32;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.hidden {
+    display: none;
+}
+
+/* Rodapé fixo */
+footer {
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #666;
+}
